@@ -1,4 +1,4 @@
-	* 	Uso de múltiples variables globales
+* 	Uso de múltiples variables globales
 Para la mayoría de acciones que afectan la partida: Control del challenge actual, obtención y detección de poderes, transiciones de challenges, aumentos a la puntuación total de los jugadores, fin de la partida, reproducción de música de fondo, control de todos los hilos.
 La mayoría se basan ya sea en contadores, donde dependiendo de el numero de estos, ocurre una acción o bien, de variables definidas como una lista de un elemento único, el cual tiene un valor booleano, donde al cambiar el valor de este se activa un hilo o proceso.
 * 	Funciones de conectividad para la comunicación con el Servidor
