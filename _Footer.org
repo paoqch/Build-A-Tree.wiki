@@ -1,0 +1,5 @@
+*** Diagrama de Cliente Python*
+[[https://cdn.discordapp.com/attachments/776591507145752597/785689831023575070/Diagrama_Python.jpg]]
+
+*** Diagrama de Servidor Java*
+[[https://cdn.discordapp.com/attachments/776591507145752597/785731294532599838/Diagrama_Java.jpg]]
